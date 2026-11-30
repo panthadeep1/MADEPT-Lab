@@ -612,3 +612,90 @@ section h3 {
         justify-content: center;
     }
 }
+
+/* ========== DARK THEME (added) ========== */
+.theme-toggle-item {
+    display: flex;
+    align-items: center;
+}
+
+.theme-toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    border: 1px solid var(--color-border);
+    background: var(--color-bg-secondary);
+    color: var(--color-text);
+    font-size: 1rem;
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.theme-toggle:hover {
+    color: var(--color-primary);
+    transform: rotate(15deg);
+}
+
+[data-theme="dark"] {
+    color-scheme: dark;
+
+    --color-bg: #0F1419;
+    --color-bg-secondary: #161C24;
+    --color-bg-tertiary: #1B222C;
+
+    --color-primary: #64B5F6;
+    --color-primary-light: #90CAF9;
+    --color-primary-dark: #BBDEFB;
+
+    --color-secondary: #26A69A;
+    --color-accent: #FF8A65;
+
+    --color-text: #E6EDF3;
+    --color-text-light: #A9B4C0;
+    --color-text-lighter: #7D8896;
+
+    --color-border: #2B3440;
+    --color-shadow: rgba(0, 0, 0, 0.45);
+}
+
+[data-theme="dark"] body {
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+[data-theme="dark"] .navbar {
+    border-bottom: 1px solid var(--color-border);
+}
+
+[data-theme="dark"] .profile-card,
+[data-theme="dark"] .research-card,
+[data-theme="dark"] .project-card,
+[data-theme="dark"] .team-member,
+[data-theme="dark"] .pub-item,
+[data-theme="dark"] .alumni-item,
+[data-theme="dark"] .contact-card {
+    background: var(--color-bg-secondary);
+}
+
+[data-theme="dark"] .news-item {
+    background: var(--color-bg);
+}
+
+[data-theme="dark"] .social-icon {
+    background-color: #232B36;
+}
+
+[data-theme="dark"] .news-container {
+    scrollbar-color: #667eea var(--color-bg-tertiary);
+}
+
+[data-theme="dark"] .news-container::-webkit-scrollbar-track {
+    background: var(--color-bg-tertiary);
+}
+
+[data-theme="dark"] .footer {
+    background: #0A0E13;
+    border-top: 1px solid var(--color-border);
+}
